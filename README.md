@@ -3,7 +3,9 @@
 Human–Computer Interaction course project  
 Abhay Panjeta and Jaswinder Singh Jattana · Acadia University
 
-![Chelsea Loveseat with different fabrics on the seat cushions and body](docs/chelsea-preview.jpg)
+**[Try FORMA Studio in your browser](https://jaswinderjattana-gdev.github.io/FORMA-Studio/)**
+
+![Chelsea Loveseat with different fabrics on the seat cushions and body](docs/MainFORMA.webp)
 
 *Development preview from the [project paper](docs/FORMA_Studio_Paper.pdf).*
 
@@ -35,7 +37,8 @@ Alternative: run `python -m http.server 8000` from the project root and open `ht
 
 ## Credits and dependencies
 - Three.js (MIT): https://github.com/mrdoob/three.js (version 0.180.0, including OrbitControls, GLTFLoader and RoomEnvironment).
-- Furniture assets and upholstery textures prepared/exported from Blender for the project; third-party sofa assets sourced from BlenderKit (Miller Sectional and Chelsea Loveseat, attributed to Ollie in project development notes). Original asset rights remain with their respective creators. Exact asset listing URLs and license records were not included in the supplied archive.
+- Furniture assets and upholstery textures prepared/exported from Blender for the project; third-party sofa assets sourced from BlenderKit (Miller Sectional and Chelsea Loveseat, attributed to Ollie in project development notes). Original asset rights remain with their respective creators. Exact asset listing URL : https://www.blendkit.com/asset-gallery-detail/144b37dc-c184-4379-9b4b-4d8b893b882b/ | https://www.blendkit.com/asset-gallery-detail/6880f6ec-b2ba-4ed2-8ee7-00974318e2b8/
+
 
 ## Limitations
 Furniture measurements are estimates (Miller 280 × 170 × 85 cm; Chelsea 190 × 90 × 80 cm), not verified product specifications. Fabric appearance depends on display and lighting. Rendering performance depends on device capabilities. Saved designs are specific to the browser and origin and may be lost if storage is cleared. Mobile and keyboard interaction could be expanded.
