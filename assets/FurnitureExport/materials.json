@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Bentley Indigo",
+    "repeat": [
+      10.0,
+      20.0
+    ],
+    "color": "materials/0/color.png",
+    "roughness": "materials/0/roughness.png",
+    "normal": "materials/0/normal.png"
+  },
+  {
+    "name": "Bungalow",
+    "repeat": [
+      10.0,
+      10.0
+    ],
+    "color": "materials/1/color.png",
+    "roughness": "materials/1/roughness.png",
+    "normal": "materials/1/normal.png"
+  },
+  {
+    "name": "Crave Berry Hibiscus",
+    "repeat": [
+      6.0,
+      6.0
+    ],
+    "color": "materials/2/color.png",
+    "roughness": "materials/2/roughness.png",
+    "normal": "materials/2/normal.png"
+  },
+  {
+    "name": "Harper Cinnamon",
+    "repeat": [
+      1.0,
+      1.0
+    ],
+    "color": "materials/3/color.png",
+    "roughness": "materials/3/roughness.png",
+    "normal": "materials/3/normal.png"
+  },
+  {
+    "name": "Leuven Olive",
+    "repeat": [
+      20.0,
+      20.0
+    ],
+    "color": "materials/4/color.png",
+    "roughness": "materials/4/roughness.png",
+    "normal": "materials/4/normal.png"
+  },
+  {
+    "name": "Milo Onyx",
+    "repeat": [
+      15.0,
+      15.0
+    ],
+    "color": "materials/5/color.png",
+    "roughness": "materials/5/roughness.png",
+    "normal": "materials/5/normal.png"
+  },
+  {
+    "name": "Royale Apple",
+    "repeat": [
+      10.0,
+      10.0
+    ],
+    "color": "materials/6/color.png",
+    "roughness": "materials/6/roughness.png",
+    "normal": "materials/6/normal.png"
+  },
+  {
+    "name": "Royale Peacock",
+    "repeat": [
+      1.0,
+      1.0
+    ],
+    "color": "materials/7/color.png",
+    "roughness": "materials/7/roughness.png",
+    "normal": "materials/7/normal.png"
+  },
+  {
+    "name": "Sunbrella Loft White",
+    "repeat": [
+      10.0,
+      10.0
+    ],
+    "color": "materials/8/color.png",
+    "roughness": "materials/8/roughness.png",
+    "normal": "materials/8/normal.png"
+  }
+]

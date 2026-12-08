@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Forma | Furniture Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <div class="brand">
+            <span class="brand-mark">◆</span>
+
+            <div>
+                <h1>FORMA / Studio</h1>
+                <p>Furniture configurator</p>
+            </div>
+        </div>
+
+        <div class="topbar-actions">
+
+            <button
+                id="undoButton"
+                class="icon-button"
+                title="Undo"
+                disabled>
+                ↶
+            </button>
+
+            <button
+                id="redoButton"
+                class="icon-button"
+                title="Redo"
+                disabled>
+                ↷
+            </button>
+
+            <button
+                id="screenshotButton"
+                class="secondary-button">
+                Save Image
+            </button>
+
+            <button
+                id="resetButton"
+                class="secondary-button">
+                Reset
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main class="app">
+
+        <!-- 3D VIEWER -->
+
+        <section id="viewer" class="viewer">
+
+            <div class="viewer-info">
+                <span class="status-dot"></span>
+                Live studio preview
+            </div>
+
+            <div class="viewer-help">
+                Drag to rotate &nbsp;•&nbsp; Scroll to zoom
+            </div>
+
+            <div id="partLabel" class="part-label">
+                <span class="part-label-dot"></span>
+                <span id="partLabelText"></span>
+            </div>
+
+        </section>
+
+
+        <!-- CUSTOMIZATION PANEL -->
+
+        <aside class="customizer-panel">
+
+            <div class="panel-header">
+
+                <p class="eyebrow">
+                    CUSTOMIZE
+                </p>
+
+                <h2 id="selectionTitle">
+                    Your furniture
+                </h2>
+
+                <p id="selectionDescription">
+                    Choose a sofa and explore its upholstery.
+                </p>
+
+            </div>
+
+
+            <div
+                id="customizationContent"
+                class="customization-content">
+
+                <div class="empty-state">
+
+                    <div class="empty-icon">
+                        ◇
+                    </div>
+
+                    <p>
+                        No component selected
+                    </p>
+
+                    <span>
+                        Select an interactive part in the 3D preview.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+
+    <script
+        type="module"
+        src="js/main.js">
+    </script>
+
+</body>
+</html>
