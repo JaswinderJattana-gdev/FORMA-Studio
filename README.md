@@ -6,8 +6,9 @@ Abhay Panjeta and Jaswinder Singh Jattana · Acadia University
 **[Try FORMA Studio in your browser](https://jaswinderjattana-gdev.github.io/FORMA-Studio/)**
 
 ![Chelsea Loveseat with different fabrics on the seat cushions and body](docs/MainFORMA.webp)
+*Preview*
 
-*Development preview from the [project paper](docs/FORMA_Studio_Paper.pdf).*
+*[project paper](docs/FORMA_Studio_Paper.pdf).*
 
 ## Overview
 FORMA Studio is a browser-based 3D furniture customizer designed around direct manipulation, immediate visual feedback and reversible exploration.
